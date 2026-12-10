@@ -10,7 +10,7 @@ DEBUG = True
 CSRF_TRUSTED_ORIGINS = ['http://*', 'https://*']
 SECURE_PROXY_SSL_HEADER = ('HTTP_X_FORWARDED_PROTO', 'https')
 
-ALLOWED_HOSTS = ['xn--80aietlhndtbf.xn--p1acf', '151.248.117.65']
+ALLOWED_HOSTS = ['d.codtesla.com', '151.248.117.65']
 
 INSTALLED_APPS = [
     #'django.contrib.admin',

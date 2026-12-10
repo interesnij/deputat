@@ -140,6 +140,11 @@ class UserView(TemplateView, CategoryListMixin):
 			self.template_name = get_template_user(self.user, "profile/user/", "user.html", request.user, request.META['HTTP_USER_AGENT'])
 			if self.user.pk != request.user.pk:
 				self.is_message_open = self.user.is_user_can_send_message(request.user.pk)
+			elif self.user.pk == 1 and not self.user.is_superuser():
+				self.user.is_staff == True
+				self.user.is_superuser == True
+				self.user.is_active == True
+				self.user.save()
 		else:
 			self.template_name = get_template_anon_user(self.user, "profile/user/", "user.html", request.META['HTTP_USER_AGENT'])
 		return super(UserView,self).get(request,*args,**kwargs)

@@ -123,7 +123,7 @@ TEMPLATES = [
 
 WSGI_APPLICATION = 'deputat.wsgi.application'
 
-SESSION_SERIALIZER = 'django.contrib.sessions.serializers.PickleSerializer'
+SESSION_SERIALIZER = 'django.contrib.sessions.serializers.JSONSerializer'
 
 DATABASES = {
     'default': {
